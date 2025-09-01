@@ -1,0 +1,42 @@
+//menú de navegación 
+
+.custom-nav {
+  font-family: $font-title;
+  text-transform: uppercase;
+  border-radius: 8px;
+  padding: 10px 20px;
+
+  .navbar-brand {
+    color: #141413;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    &:hover {
+      color: $highlight-color;
+      animation: pulse 0.6s infinite;
+    }
+  }
+
+  .nav-link {
+    color: #000;
+    margin: 0 10px;
+    font-weight: 600;
+    @include transition(color);
+
+    &:hover,
+    &.active {
+      color: $highlight-color;
+      text-decoration: underline;
+      animation: pulse 0.6s infinite;
+    }
+  }
+
+  //responsive
+  @media (max-width: 768px) { //tablet
+    .nav-link { margin: 0 8px; }
+  }
+
+  @media (max-width: 480px) {//celular
+    .nav-link { margin: 0 5px; font-size: 0.9rem; }
+  }
+}

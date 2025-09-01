@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosidades</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75,100..800&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="../estilos/style.css">
+</head>
+<body>
+    <!--Encabezado-->
+    <header>
+        <!--Menú con botón hamburguesa-->
+        <nav class="navbar navbar-expand-lg custom-nav">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="receta.html">Receta</a></li>
+                        <li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="curiosidades.html">Curiosidades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!--Titulo de la Página-->
+        <div class="titulo">
+            <h1>Bienvenido al mundo del Tiramisú</h1>  
+        </div>
+    </header>
+
+    <main>
+        <!--Cuerpo de la Página-->
+        <h2>Curiosidades sobre el tiramisú</h2> 
+
+        <div id="carrusel_curiosidades" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../imagenes/Tiramisu_08-1024x711.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="../imagenes/2447174.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="../imagenes/JO2JVZL6SZGZVCJ3EOKTYNFTVE.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrusel_curiosidades" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carrusel_curiosidades" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="contenido">
+            <h3>A este postre se le han atribuido propiedades afrodisiacas</h3>
+            <p>
+                Si el origen de este delicioso postre de la gastronomía italiana no está del todo claro, lo que sí que parece coincidir, es que, en todas las versiones,
+                destacaba por tener propiedades energéticas y afrodisiacas, probablemente por dos de sus ingredientes: el chocolate y el café.
+            </p>
+
+            <h3>El queso mascarpone no estaba en su receta original</h3>
+            <p>
+                Hoy en día no se concibe la preparación de un tiramisú sin queso mascarpone, pero esto no siempre fue así.
+                En sus orígenes, en su receta se incluían sólo cinco ingredientes: huevos, azúcar, bizcochos ‘Savoiardi’, café y cacao en polvo.
+            </p>
+
+            <h3>En todo el mundo… ¡y en el espacio!</h3>
+            <p>
+                En el año 2013 el astronauta italiano <strong>Luca Parmitano</strong> pidió en una de las entregas periódicas a la Estación Espacial Internacional algo de comida de su país;
+                lasaña incluida y, como no, con postre de tiramisú deshidratado.
+                Al vehículo automatizado que transportó hasta allí la carga que incluía este apetitoso menú se le llamó <em>‘Vehículo Automatizado de Tiramisú’</em>.
+            </p>
+
+            <h3>No existe una única receta</h3>
+            <p>
+                Existen un sinfín de recetas de tiramisú, pero todas ellas tienen más en común que diferente.
+                Por ello es un postre fantástico y tan extendido por todo el mundo, porque es capaz de incorporar pequeños detalles que se adapten a los gustos de todos.
+            </p>
+        </div>
+
+        <div class="volver">
+            <a href="../index.html"> ← Volver a la página principal</a>
+        </div>
+    </main>
+
+    <!--Pie de Página -->
+    <footer> 
+        <p> Proyecto CoderHouse | Araceli Lorenz</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

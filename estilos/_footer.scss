@@ -1,0 +1,32 @@
+//pie de página
+footer {
+  background-color: $primary-color;
+  color: $secondary-color;
+  @include flex-center;
+  padding: 20px 10px;
+  border-radius: 8px;
+  margin: 20px 15px;
+  text-align: center;
+
+  p {
+    margin: 0;
+    font-size: 1rem;
+  }
+}
+
+// Media query tablet
+@media (max-width: 768px) {
+  footer {
+    padding: 18px 8px;
+
+    p { font-size: 0.95rem; }
+  }
+}
+//media query celular
+@media (max-width: 480px) {
+  footer {
+    padding: 15px 5px;
+
+    p { font-size: 0.9rem; }
+  }
+}

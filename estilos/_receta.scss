@@ -1,0 +1,109 @@
+//css de receta
+
+.contenido-introduccion,
+.contenido,
+.consejos {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+//titulos y parrafos
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+// div ingredientes + video
+.fila-ingredientes_video {
+  display: flex;
+  gap: 20px;
+  flex-wrap: nowrap; //desktop por defecto
+}
+
+
+.ingredientes,
+.tarjeta-video,
+.pasos {
+  background-color: #fff3e0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+// ingredientes y video desktop
+.ingredientes {
+  flex: 0 0 25%;
+}
+
+.tarjeta-video {
+  flex: 0 0 75%;
+}
+
+.pasos {
+  flex: 1 1 100%;
+  margin-top: 20px;
+}
+
+.tarjeta-video iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+}
+
+
+ul, ol {
+  margin-left: 20px;
+}
+
+
+//media queries para tablet
+@media (max-width: 768px) {
+  .fila-ingredientes_video {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .ingredientes,
+  .tarjeta-video,
+  .pasos {
+    flex: 1 1 100%;
+    padding: 15px;
+  }
+
+  h1 { font-size: 28px; }
+  h2 { font-size: 22px; }
+  h3 { font-size: 18px; }
+  p, li { font-size: 14px; }
+}
+
+//media para celulares
+@media (max-width: 480px) {
+  .contenido-introduccion,
+  .contenido,
+  .consejos { padding: 15px; }
+
+  h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+  h3 { font-size: 16px; }
+  p, li { font-size: 13px; }
+}
